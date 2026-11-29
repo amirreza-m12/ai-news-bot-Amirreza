@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "احضار جنسن هوانگ، مدیرعامل انویدیا، به کنگره آمریکا",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "جوخه رباتیک لاکهیید مارتین در راه ایستگاه فضایی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/lockheed-martin-sends-robotic-welding-payload-to-space-station/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    }
+  ]
+}
