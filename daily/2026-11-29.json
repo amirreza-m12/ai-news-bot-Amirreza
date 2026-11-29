@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "رونمایی از ربات انسان‌نمای سامسونگ در CES",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "معرفی مدل OCR بسیار سبک و سریع برای پردازنده",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "category": "مدل‌های جدید",
+      "importance": 7
+    },
+    {
+      "title": "سرمایه‌گذاری ۲۸ میلیون دلاری در مرکز داده هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
+    }
+  ]
+}
