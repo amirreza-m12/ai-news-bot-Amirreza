@@ -169,6 +169,34 @@
       "link": "https://www.unite.ai/keppel-breaks-ground-on-its-first-south-korean-ai-data-center/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "جنگ قدرت بین اپل و OpenAI در بازار سخت‌افزار",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "بستن راه فرار صادرات تراشه‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ai-chip-export-controls-gpu-rental-loophole/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "مکث ۱۴ روزه آنتروپیک پیش از توسعه هوش مصنوعی جدید",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-to-test-14-day-wait-before-new-models-help-improve-future-ai/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "کنترل صادرات ربات‌های پا‌ه‌دار و نرم‌افزار هوش مصنوعی توسط چین",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
     }
   ]
 }
