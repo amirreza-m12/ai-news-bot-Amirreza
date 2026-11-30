@@ -197,6 +197,34 @@
       "link": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/",
       "category": "قوانین و اخلاق",
       "importance": 8
+    },
+    {
+      "title": "عرضه مدل جدید IBM برای تبدیل اسناد ساختاریافته",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ibm-releases-granite-docling-v2-for-structured-document-conversion/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "معرفی مدل گرانیت آی‌بی‌ام برای جستجوی اسناد تصویری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ibm-releases-granite-embedding-vision-r2-for-page-image-retrieval/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "اپل برای بهبود پاسخ‌های سیری با ناشران خبر قرارداد بست",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "کاهش ۹۸ درصدی هزینه‌های جستجوی هوش مصنوعی در DoorDash",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
     }
   ]
 }
