@@ -267,6 +267,27 @@
       "link": "https://huggingface.co/blog/allenai/olmicro",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "استقرار ۲۰۰ هزار پردازنده انویدیا در کارخانه‌های هوش مصنوعی اسرائیل",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nvidia-and-partners-deploy-over-200-000-gpus-for-israeli-ai-factories/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "خودکارسازی مدیریت بحران با ایجنت هوش مصنوعی دیتاداگ",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/datadog-automates-incident-response-and-adds-controls-for-ai-agents/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۱۰ میلیون دلاری استارتاپ Vuon",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/vuon-raises-10m-seed-to-expand-checks-on-ai-agent-answers/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
