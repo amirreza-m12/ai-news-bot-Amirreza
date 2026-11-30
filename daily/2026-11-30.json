@@ -43,6 +43,27 @@
       "link": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۷۵ میلیون دلاری استارتاپ آستربیس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/astrobase-raises-75m-series-a-to-advance-reusable-rocket-development/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "انتشار نکست‌جی‌اس ۱۶.۴ با قابلیت‌های جدید کش",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "پیش‌بینی ریسک بیماری از روی فرم سه بعدی بدن با هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ai-model-predicts-ct-biomarkers-and-disease-risk-from-3d-body-shape/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
