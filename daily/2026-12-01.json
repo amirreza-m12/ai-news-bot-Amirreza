@@ -148,6 +148,27 @@
       "link": "https://www.unite.ai/cerebras-pairs-wafer-scale-engines-with-nvidia-for-agentic-inference/",
       "category": "محصولات و شرکت‌ها",
       "importance": 8
+    },
+    {
+      "title": "رونمایی سیلزفورس از پلتفرم هوش مصنوعی امن",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/salesforce-launches-sovereign-ai-platform-for-classified-workloads/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "نفوذ با یک کلیک در پروتکل MCP",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/salt-labs-details-one-click-account-takeover-paths-in-mcp-oauth/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "هشدار کنت بک درباره تأثیر ابزارهای هوش مصنوعی بر کدنویسی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
