@@ -239,6 +239,34 @@
       "link": "https://www.unite.ai/tempus-ai-closes-personalis-deal-to-expand-ai-cancer-monitoring/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 8
+    },
+    {
+      "title": "گوگل دیپ‌مایند مدل CellGemma را معرفی کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-deepmind-releases-cellgemma-for-virtual-cancer-drug-screens/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "مدل هوش مصنوعی ارگو؛ قدرتمندین مدل آمازون",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "ابزارهای جدید گوگل دیپ‌مایند برای پژوهشگران",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-deepmind-adds-curation-and-citation-checks-to-antigravity/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "معرفی ابزار AWS Greenlight برای مدیریت هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/aws-previews-greenlight-to-verify-and-enforce-ai-agent-policies/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
     }
   ]
 }
