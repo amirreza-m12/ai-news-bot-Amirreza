@@ -127,6 +127,27 @@
       "link": "https://www.unite.ai/nvidia-expands-industrial-ai-across-us-factories-and-supply-chains/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 8
+    },
+    {
+      "title": "معرفی مهارت‌های تایید شده کودا و سرور جدید انویدیا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nvidia-introduces-verified-cuda-x-skills-and-vera-rtx-pro-server/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "ساخت مرکز داده هوش مصنوعی توسط Hut 8",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/hut-8-to-build-200-mw-ai-data-center-in-house-under-18-year-lease/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "همکاری سرایبرس و انویدیا برای تحول استدلال هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cerebras-pairs-wafer-scale-engines-with-nvidia-for-agentic-inference/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
     }
   ]
 }
