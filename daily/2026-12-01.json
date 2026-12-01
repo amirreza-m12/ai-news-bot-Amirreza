@@ -190,6 +190,27 @@
       "link": "https://www.unite.ai/supermicro-packs-2-95pb-of-raw-storage-for-ai-in-a-1u-vast-dbox/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۲۵ میلیون دلاری استارتاپ Petual",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/petual-raises-25m-series-a-to-expand-ai-audit-automation/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "گام جدید برای ساخت شبکه شناختی نسل بعد",
+      "source": "technologyreview.com",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "همکاری هوش مصنوعی اپن‌اویدنس با کالج جراحان آمریکا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openevidence-to-bring-acs-surgical-guidance-to-point-of-care-ai/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 7
     }
   ]
 }
