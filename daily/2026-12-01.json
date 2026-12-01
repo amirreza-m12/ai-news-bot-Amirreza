@@ -211,6 +211,34 @@
       "link": "https://www.unite.ai/openevidence-to-bring-acs-surgical-guidance-to-point-of-care-ai/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 7
+    },
+    {
+      "title": "گسترش همکاری اوپن‌ای‌آی و آمازون در حوزه امنیت و هوش مصنوعی",
+      "source": "openai.com",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "معرفی مدل امبدینگ جدید میسترال",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۲۵۰ میلیون دلاری ایون",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/eon-raises-250m-in-series-e-funding-at-7b-post-money-valuation/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "خرید شرکت پرسونالیس توسط تمپوس برای توسعه سرطان‌شناسی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/tempus-ai-closes-personalis-deal-to-expand-ai-cancer-monitoring/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
     }
   ]
 }
