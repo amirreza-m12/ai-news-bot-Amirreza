@@ -29,6 +29,27 @@
       "link": "https://www.unite.ai/workspace-models-give-robots-lightweight-long-term-memory/",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "نورالینک ایلان ماسک یک قدم به تجاری‌سازی نزدیک‌تر شد",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "همکاری آلترا و انویدیا برای ایمنی هوش مصنوعی فیزیکی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/altera-seeks-fpga-safety-certification-through-nvidia-halos-lab/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "عرضه ابزار متن‌باز آمازون برای مهندسی خودکار نرم‌افزار",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
