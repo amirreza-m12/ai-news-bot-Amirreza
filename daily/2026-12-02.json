@@ -141,6 +141,27 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "تأسیس نیروگاه جدید برای تأمین برق دیتاسنترهای هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/vistra-forms-venture-to-power-texas-ai-campus-with-gas-and-storage/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۱۰ میلیون دلاری گاو-ای برای هوش مصنوعی شهری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/govai-raises-10m-series-a-and-launches-ai-agents-for-local-government/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "پیشرفت مهم آنتروپیک در رمزنگاری مقاوم در برابر کوانتوم",
+      "source": "technologyreview.com",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
