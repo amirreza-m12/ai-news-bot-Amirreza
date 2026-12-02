@@ -113,6 +113,34 @@
       "link": "https://www.unite.ai/sones-personal-ai-agent-shared-tasks/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "تحول بزرگ گوگل با هوش مصنوعی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 9
+    },
+    {
+      "title": "سرورهای هوش مصنوعی انویدیا در راه ماهواره‌های اسپیس‌اکس",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 9
+    },
+    {
+      "title": "معرفی سل‌جما؛ مدل جدید گوگل دیپ‌مایند برای داروسازی",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "پایان رمزگذاری اینترنت؟ واقعیت ماجرای آنتروپیک",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
