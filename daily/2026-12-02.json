@@ -295,6 +295,27 @@
       "link": "https://www.unite.ai/starburst-unveils-nitro-to-cut-cpu-use-in-ai-agent-queries/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "نگران نباشید؛ هوش مصنوعی هنوز تنبل است!",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "عرضه نسخه فوق‌سریع دیپ‌سیک V4.1 توسط فایرورکس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/fireworks-ai-takes-deepseek-v4-1-flash-1017-ultra-fast-out-of-preview/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "گسترش قابلیت‌های هوش مصنوعی آفلاین در مایکروسافت آژور",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/microsoft-expands-azure-local-for-disconnected-ai-and-industrial-data/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
     }
   ]
 }
