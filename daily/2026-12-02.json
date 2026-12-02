@@ -64,6 +64,13 @@
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "معرفی مدل جدید TabPFN-4 با قابلیت پردازش ۱۰ میلیون سطر",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
