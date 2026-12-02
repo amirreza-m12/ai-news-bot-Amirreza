@@ -50,6 +50,20 @@
       "link": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "معرفی ارگو؛ مدل جدید آمازون برای برنامه‌نویسی",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "سل‌جما؛ مدل جدید گوگل برای پیش‌بینی رفتار سلول‌ها",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
