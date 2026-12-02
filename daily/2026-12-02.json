@@ -232,6 +232,27 @@
       "link": "https://www.unite.ai/fish-audio-launches-transcribe-2-for-voice-agents-and-recordings/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "کلادفلر برای امنیت کدهای هوش مصنوعی وارلاک را خرید",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cloudflare-acquires-varlock-to-secure-secrets-in-ai-coding-workflows/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "سرمایه‌گذاری ۱۷ میلیارد دلاری گوگل در جورجیا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-announces-georgia-data-center-campus-and-energy-funding/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "معرفی MolmoWeb 2؛ پیشرفت چشمگیر در ایجنت‌های وب",
+      "source": "huggingface.co",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
