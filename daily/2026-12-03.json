@@ -141,6 +141,27 @@
       "link": "https://www.unite.ai/cloudflare-accelerates-full-post-quantum-migration-by-two-years/",
       "category": "قوانین و اخلاق",
       "importance": 7
+    },
+    {
+      "title": "راه‌اندازی آزمایشگاه هوش مصنوعی آنتروپیک در هند",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-plans-frontier-ai-lab-in-india-for-public-sector-work/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "معرفی هویت و حافظه ایجنت توسط سیلزفورس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/salesforce-introduces-agent-identity-and-agent-memory-for-enterprises/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "گسترش اکوسیستم هوش مصنوعی سیلزفورس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/salesforce-opens-aiforce-ecosystem-to-ai-native-app-builders/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
