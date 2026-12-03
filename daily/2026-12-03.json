@@ -120,6 +120,27 @@
       "link": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "پژوهش و تحقیقات",
       "importance": 6
+    },
+    {
+      "title": "جهش ارزش آیکی‌پو امنیت به ۴ میلیارد دلار",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/aikido-security-raises-370m-series-c-at-4b-valuation-to-expand-its-team/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "شکست متا در مقابله با تبلیغات کلاهبردارانه هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "کلادفلر مهاجرت به رمزنگاری پساکوانتم را جلو انداخت",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cloudflare-accelerates-full-post-quantum-migration-by-two-years/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
     }
   ]
 }
