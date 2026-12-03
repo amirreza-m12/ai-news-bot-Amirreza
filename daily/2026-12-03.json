@@ -64,6 +64,27 @@
       "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "ان‌ویدیا موتور کومو را متن‌باز کرد",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "معیارهای جدید برای ارزیابی تست خودکار هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۸ میلیون یورویی توسط سایلنت ویوز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/silent-waves-funding-quantum-readout-cleanroom/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
     }
   ]
 }
