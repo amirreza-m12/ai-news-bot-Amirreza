@@ -204,6 +204,34 @@
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۳ میلیارد دلاری بیس‌تن با ارزش ۳۰ میلیارد دلار",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/baseten-raises-3b-series-g-at-30b-valuation-to-build-durable-ai/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 9
+    },
+    {
+      "title": "عرضه مدل هوش مصنوعی Molmo 3 برای درک فضای سه بعدی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ai2-releases-open-weight-molmo-3-for-3d-vision-and-spatial-reasoning/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "آمازون فروش اسباب‌بازی‌های هوش مصنوعی را ممنوع کرد",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "معرفی مدل جدید انویدیا برای طراحی RNA",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
