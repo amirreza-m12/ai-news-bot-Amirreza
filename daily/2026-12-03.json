@@ -29,6 +29,34 @@
       "link": "https://www.unite.ai/telegram-debuts-dictator-for-mac-and-an-algorithmic-news-feed/",
       "category": "محصولات و شرکت‌ها",
       "importance": 8
+    },
+    {
+      "title": "رونمایی گوگل از جمنای ۴ لایو با سرعت فوق‌العاده",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "نسخه جدید جمنای با قابلیت صحبت سریع‌تر",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "معرفی جمنای ۴ لایو و ترجمه همزمان",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "پشتیبانی غول‌های فناوری از رمزنگاری ضد کوانتوم",
+      "source": "openai.com",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "category": "قوانین و اخلاق",
+      "importance": 8
     }
   ]
 }
