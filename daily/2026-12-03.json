@@ -99,6 +99,27 @@
       "link": "https://www.unite.ai/galbot-brings-embodied-ai-robots-to-table-tennis-world-cup/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 5
+    },
+    {
+      "title": "استانداردهای جدید چین برای ربات‌های انسان‌نما",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/miit-unit-consults-on-nine-proposed-mandatory-humanoid-standards/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "استقرار جمنای برای ۵۰ هزار کارمند تک ماهیندرا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/tech-mahindra-plans-gemini-enterprise-rollout-for-50-000-employees/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "چالش قضاوت خروجی هوش مصنوعی و نیاز به دانش شخصی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "پژوهش و تحقیقات",
+      "importance": 6
     }
   ]
 }
