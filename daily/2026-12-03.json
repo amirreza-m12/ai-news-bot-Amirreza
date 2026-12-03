@@ -232,6 +232,27 @@
       "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "سیاست جدید دیپ‌سیک برای انتشار مدل‌های متن‌باز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/deepseek-requires-safety-margin-for-frontier-open-weight-releases/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۱۴۰ میلیون دلاری متد سکوریتی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/method-security-raises-140m-series-b-at-1-4b-valuation-to-grow-ai-defense/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "توقف ارسال تراشه‌های انویدیا به مگاسپید",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/huang-says-nvidia-halted-megaspeed-chip-shipments-over-inspections/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
     }
   ]
 }
