@@ -71,6 +71,27 @@
       "link": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "پژوهش و تحقیقات",
       "importance": 4
+    },
+    {
+      "title": "معرفی مدل Molmo 3 برای درک فضای سه‌بعدی",
+      "source": "huggingface.co",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "قوانین جدید آمازون برای اسباب‌بازی‌های هوش مصنوعی",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "سقوط بیت‌کوین به دلیل ریسک‌های رمزنگاری هوش مصنوعی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
