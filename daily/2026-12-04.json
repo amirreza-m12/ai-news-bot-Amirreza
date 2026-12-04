@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "معرفی مینی‌مکس M4؛ غول جدید هوش مصنوعی",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "عرضه مدل قدرتمند Qwen4 با پنجره متنی یک میلیونی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "طرح ۴مرحله‌ای انویدیا برای امنیت تراشه‌ها",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nvidia-outlines-four-pillar-chip-safeguards-after-senate-testimony/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "ورود آنتروپیک به شاخص نسدق-۱۰۰",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    }
+  ]
+}
