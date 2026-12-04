@@ -239,6 +239,27 @@
       "link": "https://www.unite.ai/chalk-ai-agent-evaluations/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "مدل جدید هوش مصنوعی برای خوانش افکار انسان",
+      "source": "theregister.com",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "آی‌بی‌ام کدهای هوش مصنوعی CoFrNets را متن‌باز کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ibm-open-sources-cofrnets-for-parameter-efficient-ai-models/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "معرفی کراشتראל؛ مدل جدید میسترال برای شبیه‌سازی تصادف",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
