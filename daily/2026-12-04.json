@@ -190,6 +190,20 @@
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "ارائه تخفیف ۵۰ درصدی چت‌جی‌پتی به ادارات کالیفرنیا",
+      "source": "openai.com",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
+    },
+    {
+      "title": "فایرفاکس ۱۵۹ با انیمیشن‌های اسکرول CSS",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
     }
   ]
 }
