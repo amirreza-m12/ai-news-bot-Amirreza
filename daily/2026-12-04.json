@@ -29,6 +29,27 @@
       "link": "https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 8
+    },
+    {
+      "title": "شکایت حقوق بشری از OpenAI به خاطر آلودگی اقلیمی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "پیش‌بینی آینده کسب‌وکارها با هوش مصنوعی",
+      "source": "news.mit.edu",
+      "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "category": "پژوهش و تحقیقات",
+      "importance": 6
+    },
+    {
+      "title": "تازه‌ترین اخبار هوش مصنوعی گوگل در آبان ۱۴۰۵",
+      "source": "blog.google",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 5
     }
   ]
 }
