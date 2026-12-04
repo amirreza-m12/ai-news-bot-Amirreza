@@ -50,6 +50,27 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "category": "محصولات و شرکت‌ها",
       "importance": 5
+    },
+    {
+      "title": "عرضه مدل هوش مصنوعی پزشکی MedGemma 2 توسط گوگل",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "عرضه عمومی پایگاه داده آژور هورایزن‌دی‌بی مایکروسافت",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "قدرت پنهان مسائل ساده در مهندسی نرم‌افزار",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "پژوهش و تحقیقات",
+      "importance": 4
     }
   ]
 }
