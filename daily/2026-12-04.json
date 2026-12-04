@@ -162,6 +162,27 @@
       "link": "https://www.unite.ai/fabric-buys-plushcare-to-pair-ai-with-ongoing-primary-care/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "چالش هوش مصنوعی و کامپیوترهای کوانتومی در سال ۲۰۲۷",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/quantum-computing-in-2027-ai-decoders-face-the-real-time-test/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "هک سیستم‌های دورداش با ابزارهای هوش مصنوعی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "پاکسازی کدهای قدیمی توسط اوبر با هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
