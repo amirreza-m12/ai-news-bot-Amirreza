@@ -218,6 +218,27 @@
       "link": "https://www.unite.ai/rishabh-pande-senior-director-of-data-science-at-socure-interview-series/",
       "category": "پژوهش و تحقیقات",
       "importance": 5
+    },
+    {
+      "title": "روش جدید گوگل برای یادگیری مدل‌های استدلال",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-research-uses-gradient-amplification-to-skip-rationale-warmups/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "احتمال تأخیر در انتشار گزارش مالی انویدیا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nvidia-expected-to-delay-quarterly-filing-after-cfo-reassurance/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "پلتفرم Chalk ارزیابی ایجنت‌های هوش مصنوعی را ساده کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/chalk-ai-agent-evaluations/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
