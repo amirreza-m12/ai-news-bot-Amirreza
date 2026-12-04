@@ -260,6 +260,20 @@
       "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "استراتژی جدید انتروپیک برای مدیریت ریسک هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "هشدار آی‌بی‌ام: دستکاری لایه‌های هوش مصنوعی خطر جیلبریک را زیاد می‌کند",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ibm-research-finds-benign-activation-steering-raises-jailbreak-risk/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
