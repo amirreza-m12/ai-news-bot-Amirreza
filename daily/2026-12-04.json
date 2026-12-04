@@ -127,6 +127,27 @@
       "link": "https://www.unite.ai/ga-alliance-plans-gradual-rollout-of-harveys-legal-ai-in-80-countries/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 7
+    },
+    {
+      "title": "راه‌اندازی ابزار خط فرمان برای ایجنت‌های هوش مصنوعی در دوئین",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/douyin-launches-clis-for-ai-agents-to-manage-accounts-and-ai-avatars/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "ترکیب ویدیوهای واقعی و هوش مصنوعی در سال ۲۰۲۶",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "ابزار جدید CircleCI برای کاهش هزینه‌های تست هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
