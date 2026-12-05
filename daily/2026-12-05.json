@@ -113,6 +113,20 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "category": "قوانین و اخلاق",
       "importance": 4
+    },
+    {
+      "title": "معرفی «هیلب‌نتز» توسط ساکانا AI",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "آموزش ربات‌ها با مدل‌های جهان‌ساز آودیسی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 7
     }
   ]
 }
