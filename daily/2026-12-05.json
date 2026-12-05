@@ -92,6 +92,27 @@
       "link": "https://www.unite.ai/workplace-ai-in-2027-companies-will-redesign-jobs-around-tasks-agents-can-do/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 5
+    },
+    {
+      "title": "معرفی مدل قدرتمند کیوان ۴ با پنجره متنی یک میلیونی",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "وسایل بازی هوشمند کودکان در آستانه انقراض!",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "هشدار درباره پایان رمزگذاری با پیشرفت هوش مصنوعی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "category": "قوانین و اخلاق",
+      "importance": 4
     }
   ]
 }
