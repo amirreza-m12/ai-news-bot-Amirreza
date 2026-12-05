@@ -141,6 +141,13 @@
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "category": "قوانین و اخلاق",
       "importance": 9
+    },
+    {
+      "title": "انقلاب هوش مصنوعی در رباتیک با اودیسی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/odyssey-ceo-details-few-shot-adaptation-across-robot-bodies/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
     }
   ]
 }
