@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "معرفی مدل کرونوس ۳ آمازون برای پیش‌بینی سری‌های زمانی",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "عرضه عمومی قابلیت‌های جدید مایکروسافت روی Azure Local",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "جنجال در بروکلین؛ عذرخواهی مرکز هنری برای مهمانی پالانتیر",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "category": "قوانین و اخلاق",
+      "importance": 5
+    }
+  ]
+}
