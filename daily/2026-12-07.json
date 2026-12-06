@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-07",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "کشف آسیب‌پذیری‌های امنیتی اینترنت توسط OpenAI و انتروپیک",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "category": "پژوهش و تحقیقات",
+      "importance": 9
+    },
+    {
+      "title": "بررسی صلاحیت امنیتی پژوهشگران هوش مصنوعی توسط آنسا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "تایید عدم وجود مدرک علیه انویدیا توسط وزارت دادگستری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/blanche-says-doj-currently-has-no-evidence-of-nvidia-crimes/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "رویداد AWS re:Invent 2026 و معرفی فناوری‌های جدید",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    }
+  ]
+}
