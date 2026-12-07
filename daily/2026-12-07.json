@@ -113,6 +113,20 @@
       "link": "https://www.unite.ai/why-ai-is-illogically-drawn-to-human-hands/",
       "category": "پژوهش و تحقیقات",
       "importance": 6
+    },
+    {
+      "title": "جذب سرمایه ۱۰۰ میلیون دلاری DatologyAI",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/datologyai-raises-100m-series-b-at-1b-valuation-to-fund-ai-expansion/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "چگونه گزارش باگ‌های نرم‌افزاری را تاثیرگذار کنیم؟",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
     }
   ]
 }
