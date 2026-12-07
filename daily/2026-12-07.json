@@ -190,6 +190,34 @@
       "link": "https://www.unite.ai/qiz-security-series-a-cryptography-inventory/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "ورود هوش مصنوعی به دنیای تبلیغات با درآمد میلیاردی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 9
+    },
+    {
+      "title": "تحقیقات جدید IBM برای بهینه‌سازی ترنسفورمرها",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ibm-research-estimates-compute-gains-from-dynamic-short-convolutions/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "تامین مالی ۳ میلیارد دلاری کورویو برای توسعه هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/coreweave-prices-3b-equity-offering-to-fund-ai-backlog-through-2027/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "نقش دانشمندان در عصر هوش مصنوعی از زبان دمیس هاسبیس",
+      "source": "news.mit.edu",
+      "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
