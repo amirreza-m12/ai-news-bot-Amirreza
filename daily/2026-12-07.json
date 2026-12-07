@@ -127,6 +127,27 @@
       "link": "https://www.infoq.com/news/2026/12/reporting-bugs-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 5
+    },
+    {
+      "title": "آغاز تولید انبوه روبوکارهای تنسور",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/tensor-starts-robocar-production-for-owners-and-robotaxi-fleets/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "هشدار ارشد اوپن‌آی درباره رقابت تسلیحاتی هوش مصنوعی",
+      "source": "technologyreview.com",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "عرضه نسخه بتای دستیار هوشمند «JoyAI» توسط JD.com",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/jd-com-launches-joyai-beta-to-handle-shopping-travel-and-daily-tasks/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
