@@ -50,6 +50,27 @@
       "link": "https://www.unite.ai/south-koreas-procurement-service-funds-ai-projects-in-26-budget-rise/",
       "category": "قوانین و اخلاق",
       "importance": 6
+    },
+    {
+      "title": "نسخه ۱.۰ پروتکل A2UI گوگل منتشر شد",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "موضع آنتروپیک درباره توقف جهانی هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/amodei-backs-verifiable-global-ai-pause-rejects-going-alone/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "پیش‌بینی سام اولتمن درباره رمزنگاری هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/sam-altman-expects-us-government-to-direct-ai-cryptography-research/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
     }
   ]
 }
