@@ -169,6 +169,27 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
       "category": "قوانین و اخلاق",
       "importance": 6
+    },
+    {
+      "title": "چالش‌های جدید حریم خصوصی در عصر هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/enterprise-ai-agent-privacy-controls/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۳۶ میلیون دلاری توسط QIZ Security",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/qiz-security-raises-series-a-to-scale-ai-cryptographic-posture-management/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "جذب ۳۶ میلیون دلار سرمایه برای امنیت پسا‌کوانتمی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/qiz-security-series-a-cryptography-inventory/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
