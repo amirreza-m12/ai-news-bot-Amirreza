@@ -323,6 +323,27 @@
       "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
       "category": "قوانین و اخلاق",
       "importance": 7
+    },
+    {
+      "title": "پیمان اوپن‌آی و غول‌های فناوری برای استانداردسازی ایجنت‌ها",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "دوره جدید هوش مصنوعی گوگل و کگل",
+      "source": "blog.google",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 6
+    },
+    {
+      "title": "ادعای ایران درباره توقیف پهپاد دریایی آمریکا",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 2
     }
   ]
 }
