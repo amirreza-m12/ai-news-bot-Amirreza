@@ -29,6 +29,27 @@
       "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "محصولات و شرکت‌ها",
       "importance": 8
+    },
+    {
+      "title": "تحویل بزرگ ۲۰ هزار پردازنده گرافیکی توسط مور تردز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۷.۶ میلیون دلاری برای اجرای هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "جهش ۲۶ درصدی بودجه خرید دولتی کره جنوبی با تمرکز بر هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/south-koreas-procurement-service-funds-ai-projects-in-26-budget-rise/",
+      "category": "قوانین و اخلاق",
+      "importance": 6
     }
   ]
 }
