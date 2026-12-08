@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "افت شدید ارزش سهام انویدیا و شرکت‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nvidia-closes-sharply-lower-in-broad-ai-linked-stock-retreat/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "پروژه عظیم ۲۰ گیگاواتی هوش مصنوعی در آرژانتین",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/xcity-plans-20gw-argentine-ai-buildout-using-solar-and-gas/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "راه‌اندازی ارائه‌دهنده هویت هوش مصنوعی توسط Saviynt",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/saviynt-launches-ai-agent-identity-provider-with-delegation-controls/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    }
+  ]
+}
