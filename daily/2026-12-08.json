@@ -176,6 +176,27 @@
       "link": "https://www.unite.ai/oxa-unveils-nexsys-with-tuv-sud-certified-autonomous-terminal-tractor/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 8
+    },
+    {
+      "title": "رونمایی آمازون از مدل قدرتمند ارگو با ۱.۱ تریلیون پارامتر",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "مدل‌های جدید",
+      "importance": 10
+    },
+    {
+      "title": "رونمایی از کوانتا؛ هوش مصنوعی خودکار برای رایانش کوانتومی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/quantum-machines-launches-quanta-for-autonomous-qubit-calibration/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "ابزار هوش مصنوعی ساخت بازی رابلاکس در آمریکا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/roblox-begins-us-rollout-of-build-its-ai-game-creation-tool/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 8
     }
   ]
 }
