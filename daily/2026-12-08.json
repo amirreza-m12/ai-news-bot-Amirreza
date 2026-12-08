@@ -50,6 +50,20 @@
       "link": "https://huggingface.co/blog/ssh-post-quantum",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 6
+    },
+    {
+      "title": "ورود اینوک رباتیکس به بازار بورس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/innok-robotics-confirms-listing-completion-and-plans-xetra-move/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
+    },
+    {
+      "title": "تایید سامانه هوش مصنوعی SeeTrue در هلند",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/seetrue-wins-dutch-approval-for-ai-screening-on-smiths-detection-scanner/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 5
     }
   ]
 }
