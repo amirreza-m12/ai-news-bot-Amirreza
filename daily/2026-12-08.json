@@ -85,6 +85,20 @@
       "link": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "پژوهش و تحقیقات",
       "importance": 7
+    },
+    {
+      "title": "همکاری اینفوسیس و گروه تیتان برای توسعه هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/titan-group-taps-infosys-for-companywide-ai-and-digital-capability-hub/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "سری مقالات مهندسی ساخت سیستم‌های هوش مصنوعی مطمئن",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
