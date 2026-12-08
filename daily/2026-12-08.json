@@ -239,6 +239,34 @@
       "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "مایکروسافت: بشر کنترل هوش مصنوعی را از دست داده است",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "category": "قوانین و اخلاق",
+      "importance": 9
+    },
+    {
+      "title": "معرفی مدل هوش مصنوعی نانو بانانا ۳ گوگل",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "خرید شرکت Logic توسط Brex برای توسعه هوش مصنوعی مالی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/brex-to-acquire-logic-to-build-auditable-ai-agents-for-finance/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "اعتبارنامه‌های اختصاصی برای ایجنت‌های هوش مصنوعی کلاد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-adds-individual-agent-credentials-to-claude-in-beta/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
     }
   ]
 }
