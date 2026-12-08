@@ -295,6 +295,34 @@
       "link": "https://www.zdnet.com/innovation/google-nano-banana-3-release/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "ابزار Nano Banana 3 برای ویرایش دقیق تصاویر",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "اتهام قاچاق تراشه‌های انویدیا به چین توسط وزارت دادگستری آمریکا",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "جهش ۲۵ برابری مصرف توکن در اوپن‌روتر",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openrouter-reports-25-fold-token-growth-as-agent-use-surges/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۶۵ میلیون دلاری استارتاپ سرس برای تراشه‌های نوری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ceres-announces-65m-series-a-to-commercialize-photonic-ai-chips/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
     }
   ]
 }
