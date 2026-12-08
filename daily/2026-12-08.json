@@ -134,6 +134,27 @@
       "link": "https://www.unite.ai/eclipse-foundation-launches-beta-ai-registry-for-agent-approvals/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "افزونه کوئی‌پوکس برای کلود آنتروپیک",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-launches-quickbooks-bookkeeping-plugin-for-claude/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۲۰ میلیون دلاری بیکن فوتونیکس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/beacon-photonics-raises-20m-seed-to-commercialize-chip-scale-lasers/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "عرضه عمومی نیروی کار امنیتی هوش مصنوعی Legion",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/legion-security-makes-agentic-security-workforce-generally-available/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
