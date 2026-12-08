@@ -64,6 +64,27 @@
       "link": "https://www.unite.ai/seetrue-wins-dutch-approval-for-ai-screening-on-smiths-detection-scanner/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 5
+    },
+    {
+      "title": "جذب سرمایه ۵۲ میلیون دلاری ریفلکسیوتی برای هوش مصنوعی مالی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/reflexivity-raises-52m-series-c-to-scale-ai-investment-research/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "انتقاد محقق سابق آنتروپیک از تست‌های ایمنی هوش مصنوعی",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "تصمیم‌گیری مطمئن با هوش مصنوعی احتمالی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
     }
   ]
 }
