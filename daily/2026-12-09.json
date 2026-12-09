@@ -162,6 +162,27 @@
       "link": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "عرضه جهانی ایجنت هوش مصنوعی جمنای برای محیط کار",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "دروازه هوش مصنوعی پی‌پپال با ۳.۶ میلیون درخواست ابزار",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۳۱ میلیون دلاری استارتاپ LatentWorlds",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/latentworlds-secures-31m-seed-to-expand-physical-ai-data-tools/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
     }
   ]
 }
