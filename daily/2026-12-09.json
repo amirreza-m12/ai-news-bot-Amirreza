@@ -281,6 +281,27 @@
       "link": "https://www.unite.ai/meta-brings-muse-personal-ai-agent-to-messenger-and-facebook/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "ابزار Evaluate برای سنجش کیفیت و هزینه هوش مصنوعی اسناد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/llamaindex-launches-evaluate-to-test-document-ai-quality-and-cost/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "قابلیت همکاری گروهی به پرپلکسیتی اضافه شد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/perplexity-adds-multiplayer-collaboration-to-ai-teammates/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "ریویان دستیار صوتی خود را با هوش مصنوعی کلود مجهز می‌کند",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/rivian-plans-claude-integration-and-previews-new-vehicle-ai-features/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 7
     }
   ]
 }
