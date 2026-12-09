@@ -232,6 +232,34 @@
       "link": "https://www.unite.ai/xage-security-raises-65m-equity-financing-to-expand-ai-identity-security/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 8
+    },
+    {
+      "title": "معرفی مدل FLUX 3.1 ویدیو با قابلیت‌های جدید",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "قابلیت جدید آنتروپیک برای مسدودسازی فایل‌ها در کلود",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-adds-microsoft-purview-label-blocking-to-claude-enterprise/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "سرمایه‌گذاری گوگل دیپ‌مایند برای ساخت ابزارهای هوش مصنوعی سرطان",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-deepmind-funds-fellowship-to-build-ai-tools-for-cancer-research/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "جهش موفقیت ربات‌ها در مونتاژ ایرپاد با هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/airpods-assembly-success-rose-from-64-to-92-in-skild-ai-tests/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
