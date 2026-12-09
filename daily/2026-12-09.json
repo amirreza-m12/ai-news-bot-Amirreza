@@ -71,6 +71,27 @@
       "link": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "معرفی مدل آیسبرگ ۲.۰ برای شناسایی ساختار مولکول‌ها",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/iceberg-2-0-improves-molecular-structure-ranking-from-mass-spectra/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "مدل هوش مصنوعی آیسبرگ برای شناسایی مولکول‌ها",
+      "source": "news.mit.edu",
+      "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "ساخت و ویرایش عکس در جستجوی گوگل با نانو موز ۳",
+      "source": "blog.google",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
