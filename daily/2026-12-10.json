@@ -29,6 +29,27 @@
       "link": "https://www.unite.ai/magic-shifts-from-frontier-models-to-ai-alignment-research/",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "همکاری اوپن‌آی‌سی و مون‌شات برای پیشگیری از خشونت",
+      "source": "openai.com",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "نقش آلیس هوانگ در قاچاق تراشه‌های انویدیا",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "مصرف سرسام‌آور آب و انرژی توسط کاربران حرفه‌ای OpenAI",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 7
     }
   ]
 }
