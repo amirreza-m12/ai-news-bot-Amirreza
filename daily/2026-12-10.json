@@ -162,6 +162,27 @@
       "link": "https://www.unite.ai/palantir-adds-inkling-models-to-aip-and-plans-opt-in-tinker-access/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "انقلاب آلفافولد در پیش‌بینی تعاملات پروتئینی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/alphafold-kinome-predicts-kinase-substrate-links-in-six-species/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 9
+    },
+    {
+      "title": "سرمایه‌گذاری کورویو برای ساخت مرکز داده هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/coreweave-plans-192-5-mw-ai-data-center-campus-in-indiantown-florida/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "خرید لاوندر توسط زوم‌اینفو برای تقویت هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/zoominfo-acquires-lavender-to-add-reply-intelligence-to-ai-agents/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
