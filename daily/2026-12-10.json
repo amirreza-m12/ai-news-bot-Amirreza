@@ -78,6 +78,27 @@
       "link": "https://huggingface.co/blog/qvac/transcribepsy2",
       "category": "مدل‌های جدید",
       "importance": 7
+    },
+    {
+      "title": "خیز دیپ‌سیک برای عرضه اولیه ۲۵۰ میلیارد دلاری در بورس شانگهای",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/accelerated-review-could-enable-deepseeks-mid-2027-star-market-debut/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 9
+    },
+    {
+      "title": "همکاری مزدا و OpenAI برای تحول در طراحی خودرو",
+      "source": "openai.com",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 8
+    },
+    {
+      "title": "کنترل هوش مصنوعی در مرکز توسعه‌دهندگان Keeper Security",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/keeper-security-puts-ai-agent-controls-in-new-developer-center/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
