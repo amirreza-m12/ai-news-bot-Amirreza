@@ -204,6 +204,27 @@
       "link": "https://www.unite.ai/san-francisco-housing-fund-secures-up-to-100m-in-openai-loans/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۹۰ میلیون دلاری ران‌لیر برای مدیریت ایجنت‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/runlayer-raises-90m-series-b-to-scale-enterprise-ai-agent-governance/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "پیش‌نمایش مدل جدید اولمو توسط موسسه Ai2",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ai2-previews-next-olmo-model-trained-on-google-cloud-tpus/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "عرضه ابزار پردازش اسناد OCRia-Nano-1.5",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/llamaindex-releases-ocria-nano-1-5-for-cpu-document-parsing/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
