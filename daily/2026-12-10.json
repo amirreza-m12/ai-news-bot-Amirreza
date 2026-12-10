@@ -225,6 +225,27 @@
       "link": "https://www.unite.ai/llamaindex-releases-ocria-nano-1-5-for-cpu-document-parsing/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "آپدیت جدید گوگل؛ ترکیب سینت‌آی‌دی با استانداردهای C2PA",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-adds-c2pa-checks-to-synthid-and-launches-verify-ai-for-images/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "رونمایی گوگل از مدل‌های جدید تبدیل صوت به متن جمنای",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-launches-gemini-transcribe-models-for-live-and-batch-audio/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "آپدیت جدید جمنای نوت‌بوک با کاهش ۹۳ درصدی خطاهای هوش مصنوعی",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
