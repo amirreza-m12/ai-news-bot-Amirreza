@@ -246,6 +246,27 @@
       "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "توصیه آنتروپیک برای ساده‌سازی ساختار ایجنت‌ها",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "اتصال داده‌های خودرو به هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cox-automotive-unveils-dealer-data-links-for-claude-and-chatgpt/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "افزودن ۷ اپلیکیشن جدید به جمنای گوگل",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-expands-geminis-connected-app-catalog-with-seven-integrations/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
     }
   ]
 }
