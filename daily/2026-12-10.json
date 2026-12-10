@@ -99,6 +99,27 @@
       "link": "https://www.unite.ai/keeper-security-puts-ai-agent-controls-in-new-developer-center/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "چراغ سبز به پردیس هوش مصنوعی اسپیس‌ایکس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cochise-county-approves-land-use-for-spacexs-planned-ai-campus/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "انتقال موتور پردازشی ولکس متا به بنیاد لینوکس",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "ورود پروتون به دنیای هوش مصنوعی با Lumo Code",
+      "source": "zdnet.com",
+      "link": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
