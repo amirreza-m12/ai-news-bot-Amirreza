@@ -183,6 +183,27 @@
       "link": "https://www.unite.ai/zoominfo-acquires-lavender-to-add-reply-intelligence-to-ai-agents/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "انتشار پیش‌نویس راهنمای نظارت بر هوش مصنوعی در بریتانیا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/uk-aisi-publishes-draft-best-practices-for-frontier-ai-oversight/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "نقشه‌برداری از سلول‌ها با آلفا فولد کینوم",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "وام ۱۰۰ میلیون دلاری اوپن‌آی برای مسکن سان فرانسیسکو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/san-francisco-housing-fund-secures-up-to-100m-in-openai-loans/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
