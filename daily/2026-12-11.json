@@ -29,6 +29,34 @@
       "link": "https://www.unite.ai/latent-labs-introduces-latent-x3-for-zero-shot-antibody-design/",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "انقلاب در مدل کسب‌وکار انویدیا پس از جنجال‌های اخیر",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 9
+    },
+    {
+      "title": "عرضه گجت‌های موبایلی هوش مصنوعی آمازون در سال ۲۰۲۷",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "مدل‌های جدید پیاده‌سازی صوت جمنای در راه اپلیکیشن گوگل",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "سیستم جدید گوگل برای تبدیل دقیق گفتار به متن",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
     }
   ]
 }
