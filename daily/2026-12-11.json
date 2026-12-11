@@ -85,6 +85,27 @@
       "link": "https://www.unite.ai/mhra-proposes-bounded-change-plans-for-ai-medical-devices/",
       "category": "قوانین و اخلاق",
       "importance": 7
+    },
+    {
+      "title": "ورود اوپن‌آی به بازار سخت‌افزار با تاسیس واحد در چین",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-establishes-shanghai-supply-chain-unit-for-consumer-hardware/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "خرید استارتاپ Crimson Ray توسط سیسکو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "عرضه مدل‌های هوش مصنوعی ترکی «بیلگه»",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/tubitak-bilgem-releases-bilge-turkish-ai-models-for-local-deployment/",
+      "category": "مدل‌های جدید",
+      "importance": 7
     }
   ]
 }
