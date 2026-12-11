@@ -106,6 +106,27 @@
       "link": "https://www.unite.ai/tubitak-bilgem-releases-bilge-turkish-ai-models-for-local-deployment/",
       "category": "مدل‌های جدید",
       "importance": 7
+    },
+    {
+      "title": "معرفی مدل جدید ZAYA1.5 با سرعت پردازش بالا",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "هشدار نخست‌وزیر استرالیا درباره نقش هوش مصنوعی در حملات سایبری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/albanese-calls-ai-a-major-factor-in-global-cyberattack-surge/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "گیت‌لب ۱۹.۶ با قابلیت‌های پیشرفته هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
