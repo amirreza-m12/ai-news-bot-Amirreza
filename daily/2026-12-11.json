@@ -253,6 +253,27 @@
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 6
+    },
+    {
+      "title": "نسخه جدید هوش مصنوعی OpenAI با درک مستقیم ویدیو و صدا",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "category": "مدل‌های جدید",
+      "importance": 10
+    },
+    {
+      "title": "خرید شرکت Counsel Health توسط اورا برای توسعه خدمات پزشکی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/oura-closes-counsel-health-deal-to-connect-ai-guidance-with-physicians/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "جریمه ۲۷.۵ میلیون دلاری راکت مانی به خاطر فریب کاربران",
+      "source": "zdnet.com",
+      "link": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/",
+      "category": "قوانین و اخلاق",
+      "importance": 5
     }
   ]
 }
