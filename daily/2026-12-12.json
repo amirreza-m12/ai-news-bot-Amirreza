@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "معرفی مدل GPT-6.3 Astra با قابلیت درک صوت و تصویر",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-launches-gpt-6-3-astra-with-native-audio-and-video-perception/",
+      "category": "مدل‌های جدید",
+      "importance": 10
+    },
+    {
+      "title": "معرفی GPT-6.3 Astra، مدل جدید و قدرتمند اوپن‌آی",
+      "source": "openai.com",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "category": "مدل‌های جدید",
+      "importance": 10
+    },
+    {
+      "title": "طرح سنا برای انتصاب رئیس اداره کپی‌رایت توسط رئیس‌جمهور",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    }
+  ]
+}
