@@ -57,6 +57,27 @@
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 8
+    },
+    {
+      "title": "انتقاد مدیر آنتروپیک از رهبران فناوری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/dario-amodei-says-traditional-tech-leaders-misread-ai-safety/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "عقب‌نشینی چمبرلین از قوانین جنجالی داده‌ها",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "معماری به عنوان کد برای دوران هوش مصنوعی عامل",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 6
     }
   ]
 }
