@@ -50,6 +50,20 @@
       "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
       "category": "پژوهش و تحقیقات",
       "importance": 9
+    },
+    {
+      "title": "راهنمای جامع آموزش مدل‌های زبانی بزرگ",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "انقلاب در ویرایش عکس با مدل جدید گوگل",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
