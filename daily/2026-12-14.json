@@ -246,6 +246,34 @@
       "link": "https://www.unite.ai/keyfactor-adds-post-quantum-readiness-dashboard-to-agilesec/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 6
+    },
+    {
+      "title": "عرضه رایگان ایجنت جمینای گوگل در چهار کشور",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-begins-free-gemini-agent-rollout-in-four-countries/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 9
+    },
+    {
+      "title": "معرفی سیستم هوشمند انتخاب مدل کلاد انترپرایز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "آمازون ابزار مدیریت هزینه‌های هوش مصنوعی را متن‌باز کرد",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "آپدیت جدید جمنای لایو برای انجام کارهای همزمان",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/gemini-live-begins-rollout-of-parallel-tasks-and-background-work/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
     }
   ]
 }
