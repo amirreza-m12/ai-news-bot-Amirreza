@@ -85,6 +85,20 @@
       "link": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "اعتمادسازی در نوسازی سیستم‌ها با هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/engineering-trust-ai-modernization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "معرفی سیستم هوش مصنوعی هوآوی برای شبکه‌های سازمانی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/huawei-details-stellar-ai-automation-for-enterprise-networks/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
     }
   ]
 }
