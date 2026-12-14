@@ -183,6 +183,27 @@
       "link": "https://www.unite.ai/why-developers-abandon-ai-sql-assistants/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 5
+    },
+    {
+      "title": "برندگان و بازندگان هوش مصنوعی در سال ۲۰۲۶",
+      "source": "zdnet.com",
+      "link": "https://www.zdnet.com/innovation/ai-winners-losers-2026/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه کلان دایمون رباتیکس برای هوش مصنوعی فیزیکی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/hundreds-of-millions-of-yuan-flow-to-daimon-robotics-in-strategic-round/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "خرید نووی اسپیس توسط وان استاپ سیستمز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/one-stop-systems-buys-novi-space-for-onboard-ai-and-satellite-missions/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
