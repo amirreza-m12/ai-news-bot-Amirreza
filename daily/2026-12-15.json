@@ -78,6 +78,27 @@
       "link": "https://www.unite.ai/megaport-closes-aryaka-deal-to-add-secure-enterprise-networking/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "چالش جدید ربات‌های هوشمند: حرکت کردن",
+      "source": "technologyreview.com",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "عرضه ایجنت برنامه‌نویسی و مدل جدید ساکانا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۸۵ میلیون دلاری نت‌باکس لبز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/netbox-labs-raises-85m-series-c-to-scale-ai-infrastructure-management/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
     }
   ]
 }
