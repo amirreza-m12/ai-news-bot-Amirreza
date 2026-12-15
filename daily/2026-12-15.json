@@ -260,6 +260,27 @@
       "link": "https://www.unite.ai/all-purpose-raises-180m-early-stage-funding-to-build-ai-agent-teams/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۲۰۰ میلیون دلاری گودفایر برای شفاف‌سازی هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/goodfire-raises-200m-series-c-to-solve-ai-interpretability/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "مقابله آنتروپیک با استخدام نظامی روسیه",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "نقش جمنای ۴ در تسریع تحقیقات علمی",
+      "source": "blog.google",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
     }
   ]
 }
