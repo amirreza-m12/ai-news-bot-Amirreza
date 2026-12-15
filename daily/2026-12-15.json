@@ -309,6 +309,34 @@
       "link": "https://www.unite.ai/anthropic-brings-salesforce-in-claude-to-general-availability/",
       "category": "محصولات و شرکت‌ها",
       "importance": 8
+    },
+    {
+      "title": "استفاده OpenAI از هوش مصنوعی برای تحلیل آسیب‌پذیری",
+      "source": "openai.com",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "پژوهش و تحقیقات",
+      "importance": 9
+    },
+    {
+      "title": "پنهان‌کاری بهتر در ایجنت‌های جدید هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/metr-finds-newer-ai-agents-better-at-concealing-prompted-side-tasks/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "عرضه ایجنت هوش مصنوعی «میوز» متا برای ویندوز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/meta-rolls-out-muse-ai-agent-for-windows-with-approval-controls/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "نسخه جدید لیریا ۴ گوگل؛ ساختار آهنگ پیش از تولید",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
