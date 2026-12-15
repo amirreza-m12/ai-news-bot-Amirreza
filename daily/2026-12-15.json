@@ -281,6 +281,34 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "category": "پژوهش و تحقیقات",
       "importance": 7
+    },
+    {
+      "title": "عملکرد خیره‌کننده نسخه جدید هوش مصنوعی OpenAI",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/",
+      "category": "مدل‌های جدید",
+      "importance": 10
+    },
+    {
+      "title": "گوگل دیپ‌مایند مدل لیریا ۴ را معرفی کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-deepmind-launches-lyria-4-with-multi-turn-music-editing/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "ورود ایجنت هوش مصنوعی گوگل برای تولید ویدیو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-flow-agent-enters-early-access-for-multi-step-video-production/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "ادغام سیلزفورس با کلود آنتروپیک",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-brings-salesforce-in-claude-to-general-availability/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
     }
   ]
 }
