@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-17",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "تحولی بزرگ در گفتگوهای طبیعی با جمنای لایو ۱",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "همکاری اسپیس‌ایکس و برادکام برای ساخت تراشه هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/spacex-reportedly-turns-to-broadcom-for-in-house-ai-chip/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "راه‌اندازی ابزار «نورث کد» برای برنامه‌نویسی شرکتی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    }
+  ]
+}
