@@ -232,6 +232,27 @@
       "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 8
+    },
+    {
+      "title": "تقویت امنیت سایبری با مدل جدید گوگل",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "تقویت امنیت سایبری با جمنای تیتانیوم",
+      "source": "blog.google",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "امکان غیرفعال‌سازی هوش مصنوعی در فتوشاپ و لایت‌روم",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
     }
   ]
 }
