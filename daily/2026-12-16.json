@@ -295,6 +295,34 @@
       "link": "https://www.unite.ai/anthropic-launches-sign-in-with-claude-beta-for-plugins-and-apps/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 8
+    },
+    {
+      "title": "طرح جامع ۱۰ ماده‌ای دموکرات‌ها برای قانون‌گذاری هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/house-democrats-outline-sweeping-ai-agenda-in-10-pillar-framework/",
+      "category": "قوانین و اخلاق",
+      "importance": 9
+    },
+    {
+      "title": "مدل پایه جدید π1 برای کارهای رباتیک معرفی شد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "پرپلکسیتی سیستم هیدرا را برای تحقیق وب عرضه کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "جذب سرمایه ۳۹۰ میلیون دلاری تیم‌ورکس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/teamworks-secures-390m-growth-investment-at-2-1b-plus-valuation-for-sports-ai/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
     }
   ]
 }
