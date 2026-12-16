@@ -113,6 +113,27 @@
       "link": "https://www.unite.ai/lovable-completes-first-tender-offer-for-eligible-staff-and-alumni/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 6
+    },
+    {
+      "title": "معرفی مدل جدید انویدیا برای تصمیم‌گیری ایجنت‌های هوش مصنوعی",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "مرا موراتی: به کسی خیانت نکردم!",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "چالش‌های متا در توسعه مراکز داده هوش مصنوعی",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
     }
   ]
 }
