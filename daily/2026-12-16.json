@@ -253,6 +253,27 @@
       "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 8
+    },
+    {
+      "title": "گفتگو با لیلی دش، بنیان‌گذار فیوچر کارائیب",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/lily-dash-founder-of-future-caribbean-interview-series/",
+      "category": "اخبار هوش مصنوعی",
+      "importance": 5
+    },
+    {
+      "title": "ساده‌سازی؛ راز موفقیت ایجنت‌های هوش مصنوعی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "category": "اخبار هوش مصنوعی",
+      "importance": 5
+    },
+    {
+      "title": "مصاحبه با مدیر ارشد اکسترهاپ درباره امنیت سایبری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/kanaiya-vasani-chief-product-and-marketing-officer-at-extrahop-interview-series/",
+      "category": "اخبار هوش مصنوعی",
+      "importance": 5
     }
   ]
 }
