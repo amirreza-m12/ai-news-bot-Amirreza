@@ -351,6 +351,34 @@
       "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
       "category": "قوانین و اخلاق",
       "importance": 8
+    },
+    {
+      "title": "تبدیل مدل جدید اوپن‌آی‌اس به ابزار جاسوسی ویرال شد",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "سرمایه‌گذاری ۲۵ میلیارد دلاری میکرون در نیویورک",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/micron-plans-its-first-u-s-hbm-packaging-site-in-new-york/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "مسدودسازی ۱۰ هزار اکانت توسط OpenAI",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-reports-nearly-10-000-bans-for-election-interference-attempts/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "تایپ صوتی هوش مصنوعی کلاد در تمام برنامه‌ها",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 8
     }
   ]
 }
