@@ -190,6 +190,27 @@
       "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "category": "قوانین و اخلاق",
       "importance": 5
+    },
+    {
+      "title": "سال طلایی مدل‌های هوش مصنوعی متن‌باز",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "category": "مدل‌های جدید",
+      "importance": 7
+    },
+    {
+      "title": "چرا ایجنت‌های هوش مصنوعی به لایه اعتبارسنجی نیاز دارند؟",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/enterprise-ai-agent-transaction-verification/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
+    },
+    {
+      "title": "جذب سرمایه ۶ میلیون دلاری برای توسعه ایجنت‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/solid-raises-6m-seed-to-expand-ai-agents-for-business-operations/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
     }
   ]
 }
