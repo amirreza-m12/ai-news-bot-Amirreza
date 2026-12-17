@@ -253,6 +253,27 @@
       "link": "https://www.unite.ai/computomic-federal-to-build-lanls-governed-databricks-environment/",
       "category": "محصولات و شرکت‌ها",
       "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۱۵ میلیون دلاری استارتاپ ورتیکال",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/ai-engineering-startup-vertical-secures-15m-in-seed-funding/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "هشدار سیگنال: هوش مصنوعی پیام‌رسان‌ها را نابود می‌کند",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "معرفی اسمول‌سوآرم؛ همکاری هوش مصنوعی با تقطیر خودکار",
+      "source": "huggingface.co",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
