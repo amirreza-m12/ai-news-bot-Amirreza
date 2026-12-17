@@ -274,6 +274,34 @@
       "link": "https://huggingface.co/blog/smolswarm",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "ابتکار جدید آنتروپیک با اعطای بودجه ۱۰۰ میلیون دلاری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-launches-claude-conjectures-with-grants-for-lab-testing/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 9
+    },
+    {
+      "title": "رونمایی میسترال از مدل‌های جدید با پنجره پردازش ۱ میلیونی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/mistral-ai-releases-two-nemochonk-preview-models-with-1m-token-context/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "حمایت گوگل از تیم‌های پژوهشی با هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/google-org-funds-nine-teams-testing-ai-generated-hypotheses/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "معرفی مدل EmbeddingGemma برای حوزه پزشکی",
+      "source": "blog.google",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "category": "مدل‌های جدید",
+      "importance": 8
     }
   ]
 }
