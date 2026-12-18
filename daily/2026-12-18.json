@@ -281,6 +281,27 @@
       "link": "https://openai.com/index/how-we-built-intelligent-ui",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "آغاز ثبت‌نام برای مدل‌های زبانی جدید ژاپن",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/noetra-opens-applications-for-first-frontia-language-models/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "تحریم‌های جدید آمریکا علیه شرکت‌های فناوری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/bis-adds-megaspeed-indonesia-in-47-entity-export-control-rule/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "پهپادهای نظامی با زبان دلفین‌ها با هم گفتگو می‌کنند",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
     }
   ]
 }
