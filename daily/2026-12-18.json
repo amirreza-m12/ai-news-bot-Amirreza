@@ -134,6 +134,20 @@
       "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 3
+    },
+    {
+      "title": "پایش هوش مصنوعی گرافانا کلود عمومی شد",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "رمزگشایی از مفهوم Lifetimes در زبان زنگ (Rust)",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
     }
   ]
 }
