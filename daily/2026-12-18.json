@@ -225,6 +225,34 @@
       "link": "https://www.unite.ai/ai-shopping-agents-merchant-permission/",
       "category": "قوانین و اخلاق",
       "importance": 7
+    },
+    {
+      "title": "عرضه مدل GPT-Live-1.2 با قابلیت پردازش ویدیوی زنده",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "معرفی GPT-Live-1.2 با قابلیت ویدیو دوطرفه",
+      "source": "openai.com",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "گوگل از نسخه سبک‌وزن جِمینی هلیوم رونمایی کرد",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "دردسرهای کلید مرگ تراشه‌های هوش مصنوعی",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
     }
   ]
 }
