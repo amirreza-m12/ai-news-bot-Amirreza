@@ -190,6 +190,27 @@
       "link": "https://www.unite.ai/biowings-therapeutics-raises-over-rmb-100m-seed-to-advance-ai-drug-r-and-d/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 5
+    },
+    {
+      "title": "مدل پزشکی جدید گوگل دیپ‌مایند؛ قدرتمندتر از رقبا",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "نظارت سخت‌گیرانه انویدیا بر صادرات تراشه‌ها",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nvidia-seeks-downstream-vetting-and-violation-reports-from-neoclouds/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "معرفی مدل Soul 2.0 برای طراحی تصاویر مد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
