@@ -169,6 +169,27 @@
       "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
       "category": "قوانین و اخلاق",
       "importance": 8
+    },
+    {
+      "title": "کمک ۱۰۰ میلیون دلاری آنتروپیک برای راستی‌آزمایی کلاد",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "جهش سرمایه‌گذاری هیوندای در دیتاسنتر هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
+    },
+    {
+      "title": "جذب سرمایه ۱۰۰ میلیونی برای توسعه دارو با هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/biowings-therapeutics-raises-over-rmb-100m-seed-to-advance-ai-drug-r-and-d/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 5
     }
   ]
 }
