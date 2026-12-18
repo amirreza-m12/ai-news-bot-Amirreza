@@ -113,6 +113,27 @@
       "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
       "category": "قوانین و اخلاق",
       "importance": 5
+    },
+    {
+      "title": "دادگاه ورشکستگی معامله دیزنی با کاراکتر ای‌آی را تأیید کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/delaware-bankruptcy-court-clears-disneys-character-ai-ip-license-deal/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "عرضه اولیه موفق گروث ورس در بورس توکیو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/growth-verse-raises-962-5m-in-estimated-net-proceeds-from-tokyo-ipo/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "معرفی بهترین کتاب‌های فناوری، هوش مصنوعی و علمی-تخیلی",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 3
     }
   ]
 }
