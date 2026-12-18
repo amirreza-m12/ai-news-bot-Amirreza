@@ -85,6 +85,27 @@
       "link": "https://www.unite.ai/accurx-acquires-tortus-to-bring-ai-scribe-development-in-house/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "خرید دستیار صوتی هوش مصنوعی توسط Truecaller",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/truecaller-pact-would-add-hirobin-voice-agent-to-its-platform/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
+    },
+    {
+      "title": "ابزار گرافانا برای تجمیع مدارک عیب‌یابی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/grafana-notebooks/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
+    },
+    {
+      "title": "چالش‌های مدیریت حافظه در مهاجرت به جاوا ۱۷ و تامکت",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 4
     }
   ]
 }
