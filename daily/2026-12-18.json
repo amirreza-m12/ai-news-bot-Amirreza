@@ -302,6 +302,27 @@
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "category": "پژوهش و تحقیقات",
       "importance": 7
+    },
+    {
+      "title": "مایکروسافت مهاجرت به رمزنگاری ترکیبی را جلو انداخت",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/microsoft-accelerates-hybrid-cryptography-migration-citing-ai-risk/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "عرضه ۱۲ دستیار هوش مصنوعی برای برنامه‌نویسان",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/perplexity-launches-12-pre-built-ai-teammates-for-engineering-work/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "رونمایی از ایجنت تأیید اعتبار EMET در کشف دارو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/benchsci-launches-emet-verification-agent-for-drug-discovery/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 7
     }
   ]
 }
