@@ -162,6 +162,20 @@
       "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "راز معماری MoE؛ چرا مدل ۱.۱ تریلیونی فقط ۵۵ میلیارد پارامتر استفاده می‌کند؟",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "پیکس‌ورس؛ تولید ویدیوهای ۶۰ ثانیه‌ای با یک دستور",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/pixverse-review/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 6
     }
   ]
 }
