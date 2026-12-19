@@ -113,6 +113,20 @@
       "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
       "category": "قوانین و اخلاق",
       "importance": 7
+    },
+    {
+      "title": "افشای داده‌های مرزی؛ مسافران در بی‌خبری مطلق",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "category": "قوانین و اخلاق",
+      "importance": 6
+    },
+    {
+      "title": "بهترین‌های دنیای فناوری در سال ۲۰۲۶",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 3
     }
   ]
 }
