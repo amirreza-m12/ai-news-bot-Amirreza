@@ -29,6 +29,34 @@
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "category": "پژوهش و تحقیقات",
       "importance": 8
+    },
+    {
+      "title": "محدودیت‌های جدید آنتروپیک در نسل بعدی کلود",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "معرفی مدل گفتار به گفتار جدید متا با قیمت ارزان",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "ابزار کنترل کامپیوتر OpenAI برای ویندوز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-brings-skydive-to-windows-with-temporary-free-access/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "استعفای محقق ارشد دیپ‌مایند و هشدار درباره سرعت هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
     }
   ]
 }
