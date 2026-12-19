@@ -57,6 +57,27 @@
       "link": "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/",
       "category": "قوانین و اخلاق",
       "importance": 8
+    },
+    {
+      "title": "عملکرد خیره‌کننده مدل‌های جدید اوپن‌آی‌ال",
+      "source": "openai.com",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "افزایش سرعت پردازش مدل‌های OpenAI با تراشه‌های Etched",
+      "source": "openai.com",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "کنترل صوتی اسکای‌دایو چت‌جی‌پی‌تی برای ویندوز",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
