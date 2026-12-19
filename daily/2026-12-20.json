@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-20",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "قوانین جدید ضد انحصار برای خرید استارتاپ‌ها",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "تاخیر دوباره در عرضه اسپیکر ۳۰۰ دلاری هوش مصنوعی",
+      "source": "zdnet.com",
+      "link": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 5
+    }
+  ]
+}
