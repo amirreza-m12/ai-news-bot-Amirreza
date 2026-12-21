@@ -253,6 +253,27 @@
       "link": "https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/",
       "category": "قوانین و اخلاق",
       "importance": 8
+    },
+    {
+      "title": "محدودیت‌های جنجالی آنتروپیک برای مدل‌های جدید کلود",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "انقلاب هوش مصنوعی در زیست‌شناسی",
+      "source": "technologyreview.com",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "افزایش سرعت مدل LFM3 با تکنیک DFlash2",
+      "source": "huggingface.co",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
