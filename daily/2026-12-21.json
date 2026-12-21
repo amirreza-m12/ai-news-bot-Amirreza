@@ -211,6 +211,27 @@
       "link": "https://www.unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 6
+    },
+    {
+      "title": "پرپلکسیتی API جستجوی جدید خود را معرفی کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/perplexity-rebuilds-search-api-around-a-100b-document-live-index/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "خرید پلتفرم OpenHands توسط میکرووان با مبلغ ۱۰۰ میلیون دلار",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/micro1-agrees-to-acquire-openhands-to-expand-ai-agent-research/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "عرضه نسخه آلفای پای روم برای اپلیکیشن‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/earendil-releases-open-source-pi-roam-alpha-for-multiplayer-ai-apps/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
