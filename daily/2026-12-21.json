@@ -232,6 +232,27 @@
       "link": "https://www.unite.ai/earendil-releases-open-source-pi-roam-alpha-for-multiplayer-ai-apps/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "هشدار آنتروپیک درباره محدودیت تست‌های مدل کلود",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-says-high-claude-test-scores-cannot-rule-out-misalignment/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه ۱۰۵ میلیون دلاری اپکودو برای هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "قوانین نظارت چندعاملی به قانون اساسی کلود اضافه شد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
     }
   ]
 }
