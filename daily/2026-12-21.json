@@ -85,6 +85,27 @@
       "link": "https://www.unite.ai/sprint-reply-built-easyjets-muse-booking-integration-in-two-weeks/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 6
+    },
+    {
+      "title": "بررسی معامله انویدیا و هاگینگ‌فیس در اتحادیه اروپا",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "چگونه در عصر هوش مصنوعی انسان بمانیم؟",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "سال ۲۰۲۶: دوران مدیران «بزرگ‌تر از آنکه اخراج شوند»",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
