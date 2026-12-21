@@ -120,6 +120,27 @@
       "link": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "جذب سرمایه ۷.۵ میلیون دلاری استارتاپ کوانتیولی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/quantivly-raises-7-5m-series-a-to-scale-its-radiology-ai-platform/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "راه‌اندازی هوش مصنوعی عام عاملیت‌محور کاگنیسنت برای اوراکل",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cognizant-launches-agentic-ai-offering-for-oracle-finance-teams/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "خرید مراکز داده آمازون توسط بلک‌استون",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/blackstones-bxdc-completes-acquisition-of-aws-data-center-ventures/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
