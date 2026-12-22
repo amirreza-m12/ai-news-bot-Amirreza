@@ -162,6 +162,20 @@
       "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 5
+    },
+    {
+      "title": "راه اندازی هاب هوش مصنوعی ای ام دی در چنای",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/hcltech-launches-chennai-hub-to-test-amd-ai-deployments/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "استفاده از هوش مصنوعی برای توسعه داروی جدید",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/formation-bio-licenses-miv-711-for-ai-native-clinical-development/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
     }
   ]
 }
