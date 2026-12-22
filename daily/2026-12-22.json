@@ -134,6 +134,20 @@
       "link": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 6
+    },
+    {
+      "title": "هوش مصنوعی در علم؛ ۵ پرسش بنیادین",
+      "source": "technologyreview.com",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "افزایش دوام تولید هیدروژن سبز با هوش مصنوعی MIT",
+      "source": "news.mit.edu",
+      "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
     }
   ]
 }
