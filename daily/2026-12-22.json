@@ -92,6 +92,27 @@
       "link": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "خرید شرکت هوش مصنوعی Pigment توسط SAP",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/sap-enters-exclusive-talks-to-acquire-ai-planning-company-pigment/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "قابلیت جذاب HTML-in-Canvas در نسخه ۱۵۷ کروم",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "نیروگاه خودمختار با هوش مصنوعی و روبات‌ها در کره",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/korea-southern-power-demonstrates-autonomous-plant-ai-and-robot-inspections/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
     }
   ]
 }
