@@ -197,6 +197,27 @@
       "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "category": "کاربرد و زندگی روزمره",
       "importance": 7
+    },
+    {
+      "title": "تحول بازبینی کد با هوش مصنوعی آنتروپیک",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "نظارت امنیتی لحظه‌ای بر ایجنت‌های هوش مصنوعی",
+      "source": "deepmind.google",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "ورود داده‌های مالی S&P گلوبال به پلتفرم حقوقی هاروی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/harvey-to-bring-s-and-p-global-financial-data-into-legal-ai-workflows/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
