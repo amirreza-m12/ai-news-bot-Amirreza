@@ -176,6 +176,27 @@
       "link": "https://www.unite.ai/cftc-selects-filevines-lois-ai-to-centralize-legal-case-management/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 5
+    },
+    {
+      "title": "خرید تررا سکوریتی توسط پالالو آلتو برای تست هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/palo-alto-networks-plans-terra-security-deal-for-ai-attack-testing/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "استقلال دوباره رپیدAPI و برنامه‌ریزی برای پرداخت ایجنت‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/rapidapi-gains-independence-and-plans-api-billing-for-ai-agents/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "قیمت نجومی آویز هوش مصنوعی Friend",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 5
     }
   ]
 }
