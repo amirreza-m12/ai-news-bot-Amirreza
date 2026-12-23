@@ -43,6 +43,27 @@
       "link": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts/",
       "category": "قوانین و اخلاق",
       "importance": 7
+    },
+    {
+      "title": "ربات انسان‌نمای Bolt به سرعت خیره‌کننده رسید",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/mirrorme-bolt-humanoid-reaches-12-44-m-s-in-track-running-study/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 7
+    },
+    {
+      "title": "انتشار نسخه آلفای نود جی‌اس ۲۷ با تغییرات بزرگ",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "افزایش دقت ربات دو بازو با فناوری بازخورد نیرو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/murata-finds-force-feedback-improves-dual-arm-robot-accuracy/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 6
     }
   ]
 }
