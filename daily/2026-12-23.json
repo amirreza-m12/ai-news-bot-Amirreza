@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "خطر خرابکاری پنهان مدل‌های آنتروپیک",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/metr-finds-plausible-undetected-sabotage-risk-at-anthropic/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 9
+    },
+    {
+      "title": "موضع مبهم ترامپ درباره لایحه کنترل صادرات تراشه",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/trump-declines-to-commit-to-signing-ai-chip-export-control-bill/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "رونمایی کلادفلر از سامانه دفاعی هوشمند WAF",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cloudflare-launches-autonomous-waf-beta-to-detect-attack-campaigns/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    }
+  ]
+}
