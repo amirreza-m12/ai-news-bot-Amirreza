@@ -246,6 +246,13 @@
       "link": "https://openai.com/index/animating-worlds",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 8
+    },
+    {
+      "title": "گلایه قاضی بریتانیایی از پرحروفی هوش مصنوعی",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 5
     }
   ]
 }
