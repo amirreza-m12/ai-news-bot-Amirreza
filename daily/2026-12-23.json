@@ -78,6 +78,27 @@
       "link": "https://www.unite.ai/booster-robotics-opens-booster-1-presale-for-companionship-and-development/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 6
+    },
+    {
+      "title": "فاصله ۱۱ ماهه مدل‌های متن‌باز کوچک با هوش مصنوعی پیشرو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "ارزیابی‌های هوش مصنوعی به شما دروغ می‌گویند!",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "تعلیق سرویس HCP Terraform پس از هک",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
