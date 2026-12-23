@@ -134,6 +134,27 @@
       "link": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 5
+    },
+    {
+      "title": "انقلاب آنتروپیک در امنیت کلود کد",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "ادعای عجیب متا درباره حریم خصوصی عینک‌های هوشمند",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "سرمایه‌گذاری ۳۸ میلیون دلاری کوینتی در تایوان",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/qnity-signs-taiwan-campus-deal-to-expand-ai-chip-materials-capacity/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
     }
   ]
 }
