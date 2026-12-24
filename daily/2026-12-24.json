@@ -71,6 +71,20 @@
       "link": "https://www.unite.ai/renesas-and-atom-sign-mou-for-humanoid-chips-and-factory-trials/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 6
+    },
+    {
+      "title": "خرید شرکت Composite توسط فکتوری برای توسعه عوامل هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/factory-buys-composite-to-extend-droid-agents-beyond-codebases/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "معرفی اسکالت؛ کتابخانه جدید برای لودینگ اسکلتی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 6
     }
   ]
 }
