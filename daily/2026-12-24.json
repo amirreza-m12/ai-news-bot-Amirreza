@@ -141,6 +141,27 @@
       "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
       "category": "قوانین و اخلاق",
       "importance": 6
+    },
+    {
+      "title": "از سرگیری آزمایش مدل جنجالی OpenAI",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "همکاری هش‌کورد و IBM برای رفع آسیب‌پذیری‌ها",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "انتقال مراکز داده به فضا توسط اسپیس‌ایکس",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
     }
   ]
 }
