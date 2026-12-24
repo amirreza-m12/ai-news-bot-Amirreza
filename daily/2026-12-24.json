@@ -120,6 +120,27 @@
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 5
+    },
+    {
+      "title": "سیطره هوش مصنوعی بر معماری نرم‌افزار ۲۰۲۶",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "چالش‌های تست و ارزیابی سیستم‌های هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "توبه سیلیکون‌ولی؛ رهبران فناوری به دنبال معنویت",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "category": "قوانین و اخلاق",
+      "importance": 6
     }
   ]
 }
