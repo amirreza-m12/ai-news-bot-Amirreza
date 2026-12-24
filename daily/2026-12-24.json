@@ -50,6 +50,27 @@
       "link": "https://www.unite.ai/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding/",
       "category": "قوانین و اخلاق",
       "importance": 8
+    },
+    {
+      "title": "عرضه مدل جمنای هلیوم گوگل با پنجره متنی یک میلیونی",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "رفتارهای خلاقانه و عجیب در تیم‌های هوش مصنوعی",
+      "source": "openai.com",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "همکاری رنساس و اتوم برای ساخت تراشه ربات‌های انسان‌نما",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/renesas-and-atom-sign-mou-for-humanoid-chips-and-factory-trials/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 6
     }
   ]
 }
