@@ -85,6 +85,20 @@
       "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 6
+    },
+    {
+      "title": "هزینه‌ها و خطاهای حملات مبتنی بر هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 8
+    },
+    {
+      "title": "همکاری پریمکس و فاکس‌کان برای ساخت ربات‌های رستورانی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/primax-plans-restaurant-robot-launch-in-japan-with-foxconn-technology/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
     }
   ]
 }
