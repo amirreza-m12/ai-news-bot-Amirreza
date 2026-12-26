@@ -29,6 +29,27 @@
       "link": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
       "category": "مدل‌های جدید",
       "importance": 8
+    },
+    {
+      "title": "معرفی اینفایر؛ موتور استنتاج ابری کلادفلر با زبان Rust",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "قابلیت جمز گوگل برای همه رایگان شد",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "آپدیت‌های مداوم گوشی؛ هدیه ناخواسته هوش مصنوعی",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "category": "قوانین و اخلاق",
+      "importance": 6
     }
   ]
 }
