@@ -50,6 +50,27 @@
       "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 5
+    },
+    {
+      "title": "معرفی زبان بند ۲؛ پردازش سریع‌تر مدل‌های هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "معرفی سوپر اینتلجنس ۱؛ مدل استدلالی جدید",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "category": "مدل‌های جدید",
+      "importance": 7
+    },
+    {
+      "title": "انقلاب چاپ سه‌بعدی با هوش مصنوعی",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
     }
   ]
 }
