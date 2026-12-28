@@ -141,6 +141,20 @@
       "link": "https://www.unite.ai/made-in-china-com-brings-chat-based-product-discovery-to-b2b-buyers/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 6
+    },
+    {
+      "title": "حفره امنیتی خطرناک در ایجنت هوش مصنوعی بایت‌دنس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "۶ روش برای پایبندی به اهداف ۲۰۲۷ با جستجوی گوگل",
+      "source": "blog.google",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 4
     }
   ]
 }
