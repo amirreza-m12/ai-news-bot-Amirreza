@@ -78,6 +78,27 @@
       "link": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "پژوهش و تحقیقات",
       "importance": 7
+    },
+    {
+      "title": "وقتی هوش مصنوعی اعتماد ما به نوشته‌ها را از بین برد",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "جذب سرمایه کلان استارتاپ NanoTrix در حوزه تراشه هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nanotrix-raises-several-hundred-million-rmb-in-pre-a-and-pre-a-plus-rounds/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "خودکارسازی تست‌های بازیابی خطا در اوبر",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
