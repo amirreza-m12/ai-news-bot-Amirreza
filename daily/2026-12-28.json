@@ -99,6 +99,27 @@
       "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "سال ۲۰۲۶: انقلابی در امنیت سایبری با هوش مصنوعی",
+      "source": "arstechnica.com",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "آماده‌ام مدیریت ایمیل‌هایم را به هوش مصنوعی بسپارم",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
+    },
+    {
+      "title": "حذف ماژول کنترل سخت‌افزار از نسخه جدید کلود دسکتاپ",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
     }
   ]
 }
