@@ -120,6 +120,27 @@
       "link": "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 5
+    },
+    {
+      "title": "نقش پژوهشگران DESILO در تدوین استاندارد جهانی رمزنگاری",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/desilo-researchers-help-shape-new-iso-iec-standard-for-fhe/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "طراحی دوباره سیستم داده‌های گراب برای جلوگیری از خرابی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "تحولات جدید در تجارت بین‌الملل با هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/made-in-china-com-brings-chat-based-product-discovery-to-b2b-buyers/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
     }
   ]
 }
