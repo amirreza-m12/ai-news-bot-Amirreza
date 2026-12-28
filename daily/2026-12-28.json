@@ -176,6 +176,27 @@
       "link": "https://www.unite.ai/munters-to-supply-air-and-liquid-cooling-systems-for-us-data-centers/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "آسیب‌پذیری در دستیار هوش مصنوعی آمازون",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "جزئیات جدید ریفلکشن AI از بهینه‌سازی مدل Beam 1.0",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/reflection-ai-details-beam-1-0-inference-gains-and-serving-trade-offs/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "متا ویدیوی Muse Video 2 را به هیگزفیلد آورد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
