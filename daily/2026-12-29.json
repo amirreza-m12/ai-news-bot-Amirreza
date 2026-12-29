@@ -92,6 +92,20 @@
       "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 7
+    },
+    {
+      "title": "برنامه‌های جدید کنگره برای قانون‌گذاری غول‌های فناوری",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "ابزار اداری جدید کلود؛ گامی به سوی محتوای ماشینی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
