@@ -176,6 +176,27 @@
       "link": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 3
+    },
+    {
+      "title": "تازه‌های هوش مصنوعی گوگل در دسامبر ۲۰۲۶",
+      "source": "blog.google",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "خرید AgileMD توسط ولترز کلوور برای توسعه هوش مصنوعی بالینی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/wolters-kluwer-closes-agilemd-deal-to-embed-ai-in-clinical-workflows/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "تحول تیم‌های نرم‌افزاری با هوش مصنوعی در کنفرانس QCon",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
