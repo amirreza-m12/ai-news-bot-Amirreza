@@ -71,6 +71,27 @@
       "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
       "category": "قوانین و اخلاق",
       "importance": 6
+    },
+    {
+      "title": "آنتروپیک ابزار جنجالی نسخه دسکتاپ کلود را حذف کرد",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "خنک‌کننده مایع جدید شرکت Frore برای پردازنده‌های برادکام",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/frore-systems-customizes-liquidjet-cooling-for-broadcom-ai-xpus/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "آماده‌سازی برای پیوند هوش مصنوعی به مغز انسان",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 7
     }
   ]
 }
