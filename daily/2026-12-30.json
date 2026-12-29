@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-30",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "ترامپ قانون کنترل صادرات هوش مصنوعی را امضا نمی‌کند",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "category": "قوانین و اخلاق",
+      "importance": 9
+    },
+    {
+      "title": "حضور زدی‌نت در هیئت داوران جوایز CES 2027",
+      "source": "zdnet.com",
+      "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 4
+    }
+  ]
+}
