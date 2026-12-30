@@ -155,6 +155,20 @@
       "link": "https://www.unite.ai/sharon-ai-plans-post-close-albury-orders-with-roughly-330m-placement/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 7
+    },
+    {
+      "title": "تحقیق اف‌بی‌آی درباره هک کدهای هوش مصنوعی گوگل",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "برق‌رسانی به مراکز داده هوش مصنوعی در تگزاس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/nrg-energy-signs-deal-to-serve-about-1-gw-of-texas-ai-data-center-load/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
     }
   ]
 }
