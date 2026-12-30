@@ -169,6 +169,27 @@
       "link": "https://www.unite.ai/nrg-energy-signs-deal-to-serve-about-1-gw-of-texas-ai-data-center-load/",
       "category": "کسب‌وکار و سرمایه‌گذاری",
       "importance": 8
+    },
+    {
+      "title": "ظهور معماری استریم‌هاوس و موتور ذخیره‌سازی آپاچی فلوس",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 6
+    },
+    {
+      "title": "آگودا مدیریت فیلترها را ساده کرد",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
+    },
+    {
+      "title": "۷ تنظیم کلیدی برای حلقه هوشمند اورا",
+      "source": "zdnet.com",
+      "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 3
     }
   ]
 }
