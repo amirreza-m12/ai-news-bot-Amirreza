@@ -225,6 +225,27 @@
       "link": "https://www.unite.ai/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use/",
       "category": "قوانین و اخلاق",
       "importance": 6
+    },
+    {
+      "title": "توافق بلندمدت تسلا و انتروپیک پس از چالش داده‌ای",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/musk-discloses-teslas-long-term-anthropic-deal-after-data-clash/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "عرضه ابزار متن‌باز SpannerCG توسط گوگل کلود",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "لینوکس فوق‌العاده سبک و سریع برای سیستم‌های قدیمی",
+      "source": "zdnet.com",
+      "link": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
     }
   ]
 }
