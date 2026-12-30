@@ -15,6 +15,27 @@
       "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
       "category": "محصولات و شرکت‌ها",
       "importance": 4
+    },
+    {
+      "title": "آغاز تحویل ربات‌های خانگی NEO شرکت 1X",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 8
+    },
+    {
+      "title": "پیش‌بینی جنجالی مدیر هوش مصنوعی متا درباره آینده بشر",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "رونمایی تنسنت از درگاه هوش مصنوعی یکپارچه",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/tencent-cloud-ai-gateway-combines-model-tool-and-agent-controls/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
