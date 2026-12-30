@@ -36,6 +36,27 @@
       "link": "https://www.unite.ai/tencent-cloud-ai-gateway-combines-model-tool-and-agent-controls/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "انتشار مدل تشخیص گفتار TinyASR تلگرام",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "آزمایش هوش مصنوعی در امور مالی توسط کره جنوبی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/south-koreas-fsc-plans-phased-sandbox-trials-for-financial-ai-agents/",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "دستورالعمل اضطراری کره جنوبی برای مراکز تماس هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies/",
+      "category": "قوانین و اخلاق",
+      "importance": 6
     }
   ]
 }
