@@ -85,6 +85,27 @@
       "link": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 6
+    },
+    {
+      "title": "عرضه مدل کیومن-ایمیج ۳.۵ توسط علی‌بابا",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "category": "مدل‌های جدید",
+      "importance": 9
+    },
+    {
+      "title": "سرمایه‌گذاری کلان اس‌کی هاینایکس برای توسعه تراشه‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/sk-hynix-plans-two-year-asml-duv-purchase-as-ai-memory-demand-grows/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "پخش نخستین سریال ترکیبی هوش مصنوعی در چین",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/iqiyi-premieres-its-first-full-length-hybrid-ai-multi-season-drama/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
     }
   ]
 }
