@@ -71,6 +71,20 @@
       "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 7
+    },
+    {
+      "title": "سرمایه‌گذاری کلان کره جنوبی در هوش مصنوعی پیشرفته",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "مدیریت همگام‌سازی در سوئیفت و جلوگیری از نتایج کهنه",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 6
     }
   ]
 }
