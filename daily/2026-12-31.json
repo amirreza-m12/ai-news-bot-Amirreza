@@ -22,6 +22,27 @@
       "link": "https://www.unite.ai/synthesys-review/",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 5
+    },
+    {
+      "title": "امنیت؛ اولویت اصلی آنتروپیک در سال جدید",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/anthropics-expanded-security-push-may-slow-model-development/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "نسخه ۱.۰ کیوب سندباکس برای حفظ فضای کار ایجنت‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/cube-sandbox-1-0-plans-to-preserve-ai-agent-workspaces-between-steps/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "رونمایی ال‌جی از سیستم هوش مصنوعی خودرو در CES",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/lg-electronics-plans-ces-debut-for-onspire-ai-vehicle-system/",
+      "category": "محصولات و شرکت‌ها",
+      "importance": 7
     }
   ]
 }
