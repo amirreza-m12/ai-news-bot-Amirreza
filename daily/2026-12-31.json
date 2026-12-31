@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-31",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "دسترسی به کیمی کی ۳.۲ فلش در فایرورکز",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/fireworks-ai-opens-serverless-access-to-kimi-k3-2-flash/",
+      "category": "مدل‌های جدید",
+      "importance": 8
+    },
+    {
+      "title": "جذب ۳۰۰ میلیون یوان سرمایه برای مدیریت ایجنت‌های هوش مصنوعی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/bamboocloud-raises-nearly-rmb-300m-series-d-for-ai-agent-governance/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 7
+    },
+    {
+      "title": "انقلاب در تولید ویدیو با ابزار هوش مصنوعی Synthesys",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/synthesys-review/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 5
+    }
+  ]
+}
