@@ -120,6 +120,27 @@
       "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
       "category": "کاربرد و زندگی روزمره",
       "importance": 3
+    },
+    {
+      "title": "چالش بزرگ مصرف برق مراکز داده هوش مصنوعی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 9
+    },
+    {
+      "title": "ابزار جدید TestMu Embody برای دسترسی هوش مصنوعی به دستگاه‌ها",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "نقش جدید مهندسین نرم‌افزار در عصر هوش مصنوعی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
     }
   ]
 }
