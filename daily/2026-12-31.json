@@ -92,6 +92,27 @@
       "link": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "category": "ابزارها و توسعه‌دهندگان",
       "importance": 5
+    },
+    {
+      "title": "جذب سرمایه ۱۵۰ میلیون دلاری پودو روباتیکس",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/pudu-robotics-raises-about-150m-at-2b-plus-valuation-to-expand-manufacturing/",
+      "category": "کسب‌وکار و سرمایه‌گذاری",
+      "importance": 8
+    },
+    {
+      "title": "نگاهی به آینده هوش مصنوعی در سال ۲۰۲۷",
+      "source": "marktechpost.com",
+      "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
+    },
+    {
+      "title": "پرستاری از ورود هوش مصنوعی به اتاق معاینه می‌گوید",
+      "source": "wired.com",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "category": "کاربرد و زندگی روزمره",
+      "importance": 6
     }
   ]
 }
