@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "summary_sent": false,
+  "items": [
+    {
+      "title": "افشای ناخواسته داده‌های کاربران کلاد توسط انتروپیک",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "هک دستگاه ضبط صدای پلود و افشای مکالمات خصوصی",
+      "source": "theverge.com",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "category": "قوانین و اخلاق",
+      "importance": 7
+    },
+    {
+      "title": "عرضه مدل‌های پایه‌ای جدید Arcee AI برای شخصی‌سازی",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/",
+      "category": "مدل‌های جدید",
+      "importance": 7
+    }
+  ]
+}
