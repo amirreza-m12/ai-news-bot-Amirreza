@@ -50,6 +50,34 @@
       "link": "https://www.unite.ai/faa-secures-cashless-warrant-from-air-space-intelligence/",
       "category": "قوانین و اخلاق",
       "importance": 6
+    },
+    {
+      "title": "ادعای بزرگ OpenAI در اثبات فرضیه ریمان",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+      "category": "پژوهش و تحقیقات",
+      "importance": 10
+    },
+    {
+      "title": "اجرای قوانین جدید هوش مصنوعی در کلرادو",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/colorado-ai-laws-take-effect-for-automated-decisions-and-health-care/",
+      "category": "قوانین و اخلاق",
+      "importance": 8
+    },
+    {
+      "title": "هک جدول رده‌بندی هوش مصنوعی با ۱۰ هزار ابزار مخرب",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
+    },
+    {
+      "title": "عرضه مدل هوش مصنوعی MAI Cyber 2 فلش توسط مایکروسافت",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 8
     }
   ]
 }
