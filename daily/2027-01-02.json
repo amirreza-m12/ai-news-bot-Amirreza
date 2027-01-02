@@ -22,6 +22,27 @@
       "link": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/",
       "category": "مدل‌های جدید",
       "importance": 7
+    },
+    {
+      "title": "معرفی رون؛ یک محیط برنامه‌نویسی سریع و متکی بر پردازنده گرافیکی",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "نوآ لبز ابزار هوش مصنوعی آفلاین را برای نرم‌افزارهای قدیمی عرضه کرد",
+      "source": "unite.ai",
+      "link": "https://www.unite.ai/noah-labs-offline-ai-coding-agents/",
+      "category": "ابزارها و توسعه‌دهندگان",
+      "importance": 7
+    },
+    {
+      "title": "فراتر از بنچمارک‌ها: تضمین ایمنی مدل‌های زبانی بزرگ",
+      "source": "feed.infoq.com",
+      "link": "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "category": "پژوهش و تحقیقات",
+      "importance": 7
     }
   ]
 }
